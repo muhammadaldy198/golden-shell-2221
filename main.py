@@ -1,6 +1,6 @@
 import os
 
-# Challenger: frico shell, Parmesan is the edible plate and seasoning.
+# Challenger: frico shell; Parmesan is plate, crisp, and salt in one.
 TEXT = (
     "Melt 1/4 cup Parmesan into a 4-inch round, crack one egg on it, "
     "cook 2 minutes: a salty, shattering frico shell holds a jammy "
